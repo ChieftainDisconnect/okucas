@@ -1,0 +1,1188 @@
+{
+  "_provenance": {
+    "captured_at": "2026-12-07T01:50:15Z",
+    "source": "EastMoney Data Center",
+    "transport": "emshare HttpClient and EastMoneySource",
+    "capture_tool": "tools/capture_live_interface_samples.py",
+    "sample_rule": "Each response is a parsed upstream payload captured live with pageSize=2; response bodies are retained unchanged."
+  },
+  "valuation": {
+    "query": {
+      "code": "300766",
+      "start_date": null,
+      "end_date": null
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:13Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_VALUEANALYSIS_DET",
+        "columns": "TRADE_DATE,CLOSE_PRICE,CHANGE_RATE,TOTAL_MARKET_CAP,NOTLIMITED_MARKETCAP_A,TOTAL_SHARES,FREE_SHARES_A,PE_TTM,PE_LAR,PB_MRQ,PEG_CAR,PCF_OCF_TTM,PS_TTM,SECURITY_CODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "TRADE_DATE",
+        "sortTypes": "-1",
+        "filter": "(SECURITY_CODE=\"300766\")"
+      }
+    },
+    "response": {
+      "version": "502e7e032f6202f712f817278fc75ba8",
+      "result": {
+        "pages": 935,
+        "data": [
+          {
+            "TRADE_DATE": "2026-12-04 00:00:00",
+            "CLOSE_PRICE": 19.37,
+            "CHANGE_RATE": -5.419921875,
+            "TOTAL_MARKET_CAP": 8544000329.41,
+            "NOTLIMITED_MARKETCAP_A": 6932678696.06,
+            "TOTAL_SHARES": 441094493,
+            "FREE_SHARES_A": 357908038,
+            "PE_TTM": 796.19690612,
+            "PE_LAR": -244.18050739,
+            "PB_MRQ": 5.42455579,
+            "PEG_CAR": 62.025483780412,
+            "PCF_OCF_TTM": 110.05887326,
+            "PS_TTM": 13.97410099,
+            "SECURITY_CODE": "300766"
+          },
+          {
+            "TRADE_DATE": "2026-12-03 00:00:00",
+            "CLOSE_PRICE": 20.48,
+            "CHANGE_RATE": 1.99203187251,
+            "TOTAL_MARKET_CAP": 9033615216.64,
+            "NOTLIMITED_MARKETCAP_A": 7329956618.24,
+            "TOTAL_SHARES": 441094493,
+            "FREE_SHARES_A": 357908038,
+            "PE_TTM": 841.8230582,
+            "PE_LAR": -258.17329847,
+            "PB_MRQ": 5.73541056,
+            "PEG_CAR": 65.579861013039,
+            "PCF_OCF_TTM": 116.36580921,
+            "PS_TTM": 14.7748884,
+            "SECURITY_CODE": "300766"
+          }
+        ],
+        "count": 1869
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "80031d2355c935d409ac7966a2515a62671ac24d59b4a3aee4bb03acbb8d2e2b"
+  },
+  "valuation_bounded": {
+    "query": {
+      "code": "300766",
+      "start_date": "20261130",
+      "end_date": "20261204"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:13Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_VALUEANALYSIS_DET",
+        "columns": "TRADE_DATE,CLOSE_PRICE,CHANGE_RATE,TOTAL_MARKET_CAP,NOTLIMITED_MARKETCAP_A,TOTAL_SHARES,FREE_SHARES_A,PE_TTM,PE_LAR,PB_MRQ,PEG_CAR,PCF_OCF_TTM,PS_TTM,SECURITY_CODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "TRADE_DATE",
+        "sortTypes": "-1",
+        "filter": "(SECURITY_CODE=\"300766\")(TRADE_DATE>='2026-11-30')(TRADE_DATE<='2026-12-04')"
+      }
+    },
+    "response": {
+      "version": "6f7266121eb9e9e0e35b4df743c9e923",
+      "result": {
+        "pages": 3,
+        "data": [
+          {
+            "TRADE_DATE": "2026-12-04 00:00:00",
+            "CLOSE_PRICE": 19.37,
+            "CHANGE_RATE": -5.419921875,
+            "TOTAL_MARKET_CAP": 8544000329.41,
+            "NOTLIMITED_MARKETCAP_A": 6932678696.06,
+            "TOTAL_SHARES": 441094493,
+            "FREE_SHARES_A": 357908038,
+            "PE_TTM": 796.19690612,
+            "PE_LAR": -244.18050739,
+            "PB_MRQ": 5.42455579,
+            "PEG_CAR": 62.025483780412,
+            "PCF_OCF_TTM": 110.05887326,
+            "PS_TTM": 13.97410099,
+            "SECURITY_CODE": "300766"
+          },
+          {
+            "TRADE_DATE": "2026-12-03 00:00:00",
+            "CLOSE_PRICE": 20.48,
+            "CHANGE_RATE": 1.99203187251,
+            "TOTAL_MARKET_CAP": 9033615216.64,
+            "NOTLIMITED_MARKETCAP_A": 7329956618.24,
+            "TOTAL_SHARES": 441094493,
+            "FREE_SHARES_A": 357908038,
+            "PE_TTM": 841.8230582,
+            "PE_LAR": -258.17329847,
+            "PB_MRQ": 5.73541056,
+            "PEG_CAR": 65.579861013039,
+            "PCF_OCF_TTM": 116.36580921,
+            "PS_TTM": 14.7748884,
+            "SECURITY_CODE": "300766"
+          }
+        ],
+        "count": 5
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "f1eaa884d49f66acf82ebd0c1aabb14fc0095eaf370b8ced5a91f162547bffe2"
+  },
+  "dividend_report": {
+    "query": {
+      "dataset": "report",
+      "report_date": "20251231",
+      "code": null
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:13Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_SHAREBONUS_DET",
+        "columns": "ALL",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "PLAN_NOTICE_DATE,SECURITY_CODE,REPORT_DATE",
+        "sortTypes": "-1,1,-1",
+        "filter": "(REPORT_DATE='2025-12-31')"
+      }
+    },
+    "response": {
+      "version": "99e8b3535ed6d6855a977643746837e9",
+      "result": {
+        "pages": 1825,
+        "data": [
+          {
+            "SECUCODE": "300789.SZ",
+            "SECURITY_NAME_ABBR": "唐源电气",
+            "SECURITY_INNER_CODE": "1001194783",
+            "ORG_CODE": "10743756",
+            "SECURITY_CODE": "300789",
+            "BONUS_IT_RATIO": null,
+            "BONUS_RATIO": null,
+            "IT_RATIO": null,
+            "PRETAX_BONUS_RMB": 1.3,
+            "PLAN_NOTICE_DATE": "2026-06-30 00:00:00",
+            "EQUITY_RECORD_DATE": "2026-07-28 00:00:00",
+            "EX_DIVIDEND_DATE": "2026-07-29 00:00:00",
+            "REPORT_DATE": "2025-12-31 00:00:00",
+            "ASSIGN_PROGRESS": "实施分配",
+            "IMPL_PLAN_PROFILE": "10派1.30元(含税,扣税后1.17元)",
+            "NOTICE_DATE": "2026-07-21 00:00:00",
+            "MARKET_TYPE": "069001002002",
+            "EX_DIVIDEND_DAYS": 131,
+            "IS_KCB": null,
+            "BASIC_EPS": 0.1826,
+            "BVPS": 7.2348696712,
+            "PER_CAPITAL_RESERVE": 2.319500415008,
+            "PER_UNASSIGN_PROFIT": 3.594296837413,
+            "PNP_YOY_RATIO": -63.975626454047,
+            "TOTAL_SHARES": 143849057,
+            "PUBLISH_DATE": "2026-04-29 00:00:00",
+            "DIVIDENT_RATIO": 0.007869249395,
+            "D10_CLOSE_ADJCHRATE": -10.80472707,
+            "BD10_CLOSE_ADJCHRATE": 4.22712934,
+            "D30_CLOSE_ADJCHRATE": -1.57099698
+          },
+          {
+            "SECUCODE": "300984.SZ",
+            "SECURITY_NAME_ABBR": "金沃股份",
+            "SECURITY_INNER_CODE": "1002296932",
+            "ORG_CODE": "10000051704",
+            "SECURITY_CODE": "300984",
+            "BONUS_IT_RATIO": 4,
+            "BONUS_RATIO": null,
+            "IT_RATIO": 4,
+            "PRETAX_BONUS_RMB": 3,
+            "PLAN_NOTICE_DATE": "2026-06-16 00:00:00",
+            "EQUITY_RECORD_DATE": "2026-07-07 00:00:00",
+            "EX_DIVIDEND_DATE": "2026-07-08 00:00:00",
+            "REPORT_DATE": "2025-12-31 00:00:00",
+            "ASSIGN_PROGRESS": "实施分配",
+            "IMPL_PLAN_PROFILE": "10转4股派3.00元(含税,扣税后2.70元)",
+            "NOTICE_DATE": "2026-07-01 00:00:00",
+            "MARKET_TYPE": "069001002002",
+            "EX_DIVIDEND_DAYS": 152,
+            "IS_KCB": null,
+            "BASIC_EPS": 0.4,
+            "BVPS": 8.548641117874,
+            "PER_CAPITAL_RESERVE": 5.865923902017,
+            "PER_UNASSIGN_PROFIT": 1.607834855059,
+            "PNP_YOY_RATIO": 84.416428456371,
+            "TOTAL_SHARES": 137466196,
+            "PUBLISH_DATE": "2026-04-14 00:00:00",
+            "DIVIDENT_RATIO": 0.004995004995,
+            "D10_CLOSE_ADJCHRATE": 1.32052821,
+            "BD10_CLOSE_ADJCHRATE": 8.25522711,
+            "D30_CLOSE_ADJCHRATE": -23.44221106
+          }
+        ],
+        "count": 3650
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "360c56d20d9f681aecc3fee65302ab9b2225eef2fca69a2c9afb46699b6fd803"
+  },
+  "dividend_detail": {
+    "query": {
+      "dataset": "detail",
+      "report_date": null,
+      "code": "600000"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:13Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_SHAREBONUS_DET",
+        "columns": "ALL",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "REPORT_DATE,PLAN_NOTICE_DATE",
+        "sortTypes": "-1,-1",
+        "filter": "(SECURITY_CODE=\"600000\")"
+      }
+    },
+    "response": {
+      "version": "6ce02df4d55325c9ff37b1d37e5fc68c",
+      "result": {
+        "pages": 13,
+        "data": [
+          {
+            "SECUCODE": "600000.SH",
+            "SECURITY_NAME_ABBR": "浦发银行",
+            "SECURITY_INNER_CODE": "1000002165",
+            "ORG_CODE": "10002252",
+            "SECURITY_CODE": "600000",
+            "BONUS_IT_RATIO": null,
+            "BONUS_RATIO": null,
+            "IT_RATIO": null,
+            "PRETAX_BONUS_RMB": 4.2,
+            "PLAN_NOTICE_DATE": "2026-03-31 00:00:00",
+            "EQUITY_RECORD_DATE": "2026-07-15 00:00:00",
+            "EX_DIVIDEND_DATE": "2026-07-16 00:00:00",
+            "REPORT_DATE": "2025-12-31 00:00:00",
+            "ASSIGN_PROGRESS": "实施分配",
+            "IMPL_PLAN_PROFILE": "10派4.20元(含税,扣税后3.78元)",
+            "NOTICE_DATE": "2026-07-10 00:00:00",
+            "MARKET_TYPE": "069001001001",
+            "EX_DIVIDEND_DAYS": 144,
+            "IS_KCB": null,
+            "BASIC_EPS": 1.52,
+            "BVPS": 22.13,
+            "PER_CAPITAL_RESERVE": 4.037140455173,
+            "PER_UNASSIGN_PROFIT": 7.53506875638,
+            "PNP_YOY_RATIO": 10.517709967519,
+            "TOTAL_SHARES": 33305838300,
+            "PUBLISH_DATE": "2026-03-31 00:00:00",
+            "DIVIDENT_RATIO": 0.045112781955,
+            "D10_CLOSE_ADJCHRATE": -0.68762279,
+            "BD10_CLOSE_ADJCHRATE": 7.6300578,
+            "D30_CLOSE_ADJCHRATE": 2.48587571
+          },
+          {
+            "SECUCODE": "600000.SH",
+            "SECURITY_NAME_ABBR": "浦发银行",
+            "SECURITY_INNER_CODE": "1000002165",
+            "ORG_CODE": "10002252",
+            "SECURITY_CODE": "600000",
+            "BONUS_IT_RATIO": null,
+            "BONUS_RATIO": null,
+            "IT_RATIO": null,
+            "PRETAX_BONUS_RMB": 4.1,
+            "PLAN_NOTICE_DATE": "2025-03-29 00:00:00",
+            "EQUITY_RECORD_DATE": "2025-07-15 00:00:00",
+            "EX_DIVIDEND_DATE": "2025-07-16 00:00:00",
+            "REPORT_DATE": "2024-12-31 00:00:00",
+            "ASSIGN_PROGRESS": "实施分配",
+            "IMPL_PLAN_PROFILE": "10派4.10元(含税,扣税后3.69元)",
+            "NOTICE_DATE": "2025-07-10 00:00:00",
+            "MARKET_TYPE": "069001001001",
+            "EX_DIVIDEND_DAYS": 509,
+            "IS_KCB": null,
+            "BASIC_EPS": 1.36,
+            "BVPS": 22.36,
+            "PER_CAPITAL_RESERVE": 2.790985282093,
+            "PER_UNASSIGN_PROFIT": 7.84958435541,
+            "PNP_YOY_RATIO": 23.309356438341,
+            "TOTAL_SHARES": 30267679579,
+            "PUBLISH_DATE": "2025-03-29 00:00:00",
+            "DIVIDENT_RATIO": 0.029432878679,
+            "D10_CLOSE_ADJCHRATE": -2.49042146,
+            "BD10_CLOSE_ADJCHRATE": -1.76304654,
+            "D30_CLOSE_ADJCHRATE": 2.00296736
+          }
+        ],
+        "count": 26
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "f30f945f84c4fa2deb8c080979f5424f57b338d23a682931a870dc2cfda597c7"
+  },
+  "repurchase": {
+    "query": {
+      "code": null,
+      "start_date": null,
+      "end_date": null,
+      "progress": null
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:13Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPTA_WEB_GETHGLIST_NEW",
+        "columns": "DIM_SCODE,SECURITYSHORTNAME,NEWPRICE,REPURPRICECAP,REPURNUMLOWER,REPURNUMCAP,ZSZXX,ZSZSX,REPURAMOUNTLOWER,REPURAMOUNTLIMIT,REPURSTARTDATE,REPURPROGRESS,REPURPRICELOWER1,REPURPRICECAP1,REPURNUM,REPURAMOUNT,UPD,REPURCODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "UPD,DIM_DATE,DIM_SCODE,REPURCODE",
+        "sortTypes": "-1,-1,-1,-1"
+      }
+    },
+    "response": {
+      "version": "1c137a45782e67c67dc0225b8082518a",
+      "result": {
+        "pages": 3007,
+        "data": [
+          {
+            "DIM_SCODE": "688797",
+            "SECURITYSHORTNAME": "臻宝科技",
+            "NEWPRICE": 179.76,
+            "REPURPRICECAP": 270,
+            "REPURNUMLOWER": 296296,
+            "REPURNUMCAP": 444444,
+            "ZSZXX": 0.190801362115,
+            "ZSZSX": 0.286202043172,
+            "REPURAMOUNTLOWER": 80000000,
+            "REPURAMOUNTLIMIT": 120000000,
+            "REPURSTARTDATE": null,
+            "REPURPROGRESS": "001",
+            "REPURPRICELOWER1": null,
+            "REPURPRICECAP1": null,
+            "REPURNUM": null,
+            "REPURAMOUNT": null,
+            "UPD": "2026-12-05 00:00:00",
+            "REPURCODE": "16842"
+          },
+          {
+            "DIM_SCODE": "688646",
+            "SECURITYSHORTNAME": "逸飞激光",
+            "NEWPRICE": 56.68,
+            "REPURPRICECAP": 83.45,
+            "REPURNUMLOWER": 1198300,
+            "REPURNUMCAP": 2396600,
+            "ZSZXX": 1.272585823026,
+            "ZSZSX": 2.545171646053,
+            "REPURAMOUNTLOWER": 100000000,
+            "REPURAMOUNTLIMIT": 200000000,
+            "REPURSTARTDATE": "2026-12-04 00:00:00",
+            "REPURPROGRESS": "001",
+            "REPURPRICELOWER1": null,
+            "REPURPRICECAP1": null,
+            "REPURNUM": null,
+            "REPURAMOUNT": null,
+            "UPD": "2026-12-05 00:00:00",
+            "REPURCODE": "17027"
+          }
+        ],
+        "count": 6013
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "eedd76da7133f6d5d828e20143493a9b89786b73f7747cccf477ffe33227da5a"
+  },
+  "repurchase_filtered": {
+    "query": {
+      "code": "605060",
+      "start_date": "20261205",
+      "end_date": "20261205",
+      "progress": "004"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:13Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPTA_WEB_GETHGLIST_NEW",
+        "columns": "DIM_SCODE,SECURITYSHORTNAME,NEWPRICE,REPURPRICECAP,REPURNUMLOWER,REPURNUMCAP,ZSZXX,ZSZSX,REPURAMOUNTLOWER,REPURAMOUNTLIMIT,REPURSTARTDATE,REPURPROGRESS,REPURPRICELOWER1,REPURPRICECAP1,REPURNUM,REPURAMOUNT,UPD,REPURCODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "UPD,DIM_DATE,DIM_SCODE,REPURCODE",
+        "sortTypes": "-1,-1,-1,-1",
+        "filter": "(DIM_SCODE=\"605060\")(REPURPROGRESS=\"004\")(UPD>='2026-12-05')(UPD<='2026-12-05')"
+      }
+    },
+    "response": {
+      "version": "d97ede3f30fe755ebaa881af468e7cf2",
+      "result": {
+        "pages": 1,
+        "data": [
+          {
+            "DIM_SCODE": "605060",
+            "SECURITYSHORTNAME": "联德股份",
+            "NEWPRICE": 28.48,
+            "REPURPRICECAP": 40,
+            "REPURNUMLOWER": 625000,
+            "REPURNUMCAP": 1250000,
+            "ZSZXX": 0.259786683958,
+            "ZSZSX": 0.519573367916,
+            "REPURAMOUNTLOWER": 25000000,
+            "REPURAMOUNTLIMIT": 50000000,
+            "REPURSTARTDATE": "2026-12-01 00:00:00",
+            "REPURPROGRESS": "004",
+            "REPURPRICELOWER1": 28.3,
+            "REPURPRICECAP1": 30.26,
+            "REPURNUM": 170000,
+            "REPURAMOUNT": 5014100,
+            "UPD": "2026-12-05 00:00:00",
+            "REPURCODE": "17185"
+          }
+        ],
+        "count": 1
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "60074d39b4504e17e6c699c98ab49d2622757e2789b67caabde9defc38a191df"
+  },
+  "restricted_summary": {
+    "query": {
+      "dataset": "summary",
+      "market": "全部股票",
+      "start_date": null,
+      "end_date": null,
+      "code": null,
+      "free_date": null
+    },
+    "resolved_date": "2026-12-07",
+    "captured_at": "2026-12-07T01:50:14Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_LIFTDAY_STA",
+        "columns": "FREE_DATE,LIFT_ORG_NUM,PLAN_LIFT_NUM,LIFT_NUM,MARKET_CAP,INDEX_CODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "FREE_DATE",
+        "sortTypes": "1",
+        "filter": "(INDEX_CODE=\"000300\")(FREE_DATE='2026-12-07')",
+        "quoteColumns": "f2~03~INDEX_CODE,f3~03~INDEX_CODE,f124~03~INDEX_CODE"
+      }
+    },
+    "response": {
+      "version": "795eeb3202e8c62c3e8090183ca8e7f2",
+      "result": {
+        "pages": 1,
+        "data": [
+          {
+            "FREE_DATE": "2026-12-07 00:00:00",
+            "LIFT_ORG_NUM": 10,
+            "PLAN_LIFT_NUM": 56396.2671,
+            "LIFT_NUM": 56387.2671,
+            "MARKET_CAP": 5953432.109604,
+            "INDEX_CODE": "000300",
+            "f2": 4002.19,
+            "f3": -0.09,
+            "f124": 1796608194
+          }
+        ],
+        "count": 1
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "e8cdad8d940638f96ee37e7e47a9d1d761863c0a3268fb57de8e5c555913a3e2",
+    "date_lookup": {
+      "captured_at": "2026-12-07T01:50:14Z",
+      "request": {
+        "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+        "params": {
+          "reportName": "RPT_LIFTDAY_STA",
+          "columns": "FREE_DATE",
+          "pageNumber": "1",
+          "pageSize": "1",
+          "source": "WEB",
+          "client": "WEB",
+          "sortColumns": "FREE_DATE",
+          "sortTypes": "-1",
+          "filter": "(INDEX_CODE=\"000300\")(FREE_DATE<='2026-12-07')"
+        }
+      },
+      "response": {
+        "version": "5e8b1040ca72342c7ed14ae9f6f6875c",
+        "result": {
+          "pages": 3994,
+          "data": [
+            {
+              "FREE_DATE": "2026-12-07 00:00:00"
+            }
+          ],
+          "count": 3994
+        },
+        "success": true,
+        "message": "ok",
+        "code": 0
+      },
+      "response_sha256": "ea15c7759f671b440609a57c7c4a548f9ced772c47ccd3d5c75b4e57416d9c45"
+    }
+  },
+  "restricted_detail": {
+    "query": {
+      "dataset": "detail",
+      "market": "全部股票",
+      "start_date": null,
+      "end_date": null,
+      "code": null,
+      "free_date": null
+    },
+    "resolved_date": "2026-12-07",
+    "captured_at": "2026-12-07T01:50:14Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_LIFT_STAGE",
+        "columns": "SECURITY_CODE,SECURITY_NAME_ABBR,FREE_DATE,FREE_SHARES_TYPE,ABLE_FREE_SHARES,CURRENT_FREE_SHARES,LIFT_MARKET_CAP,FREE_RATIO,NEW,B20_ADJCHRATE,A20_ADJCHRATE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "FREE_DATE,CURRENT_FREE_SHARES",
+        "sortTypes": "1,1",
+        "filter": "(FREE_DATE='2026-12-07')"
+      }
+    },
+    "response": {
+      "version": "15fe98b014f69b71955245c16ee036a0",
+      "result": {
+        "pages": 5,
+        "data": [
+          {
+            "SECURITY_CODE": "603900",
+            "SECURITY_NAME_ABBR": "莱绅通灵",
+            "FREE_DATE": "2026-12-07 00:00:00",
+            "FREE_SHARES_TYPE": "股权激励限售股份",
+            "ABLE_FREE_SHARES": 18,
+            "CURRENT_FREE_SHARES": 18,
+            "LIFT_MARKET_CAP": 86.94,
+            "FREE_RATIO": 0.000525204199,
+            "NEW": 4.83,
+            "B20_ADJCHRATE": -9.38086304,
+            "A20_ADJCHRATE": 0
+          },
+          {
+            "SECURITY_CODE": "002824",
+            "SECURITY_NAME_ABBR": "和胜股份",
+            "FREE_DATE": "2026-12-07 00:00:00",
+            "FREE_SHARES_TYPE": "股权激励限售股份",
+            "ABLE_FREE_SHARES": 35.1192,
+            "CURRENT_FREE_SHARES": 35.1192,
+            "LIFT_MARKET_CAP": 542.59164,
+            "FREE_RATIO": 0.001552745037,
+            "NEW": 15.45,
+            "B20_ADJCHRATE": -12.95774648,
+            "A20_ADJCHRATE": 0
+          }
+        ],
+        "count": 10
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "a1ad2de301699033fc95806374ec2f66f3bb33970a6c29f0a16156baf7df1f08",
+    "date_lookup": {
+      "captured_at": "2026-12-07T01:50:14Z",
+      "request": {
+        "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+        "params": {
+          "reportName": "RPT_LIFT_STAGE",
+          "columns": "FREE_DATE",
+          "pageNumber": "1",
+          "pageSize": "1",
+          "source": "WEB",
+          "client": "WEB",
+          "sortColumns": "FREE_DATE",
+          "sortTypes": "-1",
+          "filter": "(FREE_DATE<='2026-12-07')"
+        }
+      },
+      "response": {
+        "version": "b73d57fa6686b81f562addadbeb664e6",
+        "result": {
+          "pages": 29041,
+          "data": [
+            {
+              "FREE_DATE": "2026-12-07 00:00:00"
+            }
+          ],
+          "count": 29041
+        },
+        "success": true,
+        "message": "ok",
+        "code": 0
+      },
+      "response_sha256": "a8c73558010b030c6193273060850f4aad15471fb234329025ff8e89cded764c"
+    }
+  },
+  "restricted_queue": {
+    "query": {
+      "dataset": "queue",
+      "market": "全部股票",
+      "start_date": null,
+      "end_date": null,
+      "code": "600000",
+      "free_date": null
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:14Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_LIFT_STAGE",
+        "columns": "FREE_DATE,BATCH_HOLDER_NUM,ABLE_FREE_SHARES,CURRENT_FREE_SHARES,NON_FREE_SHARES,LIFT_MARKET_CAP,TOTAL_RATIO,FREE_RATIO,NEW,FREE_SHARES_TYPE,B20_ADJCHRATE,A20_ADJCHRATE,SECURITY_CODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "FREE_DATE",
+        "sortTypes": "-1",
+        "filter": "(SECURITY_CODE=\"600000\")"
+      }
+    },
+    "response": {
+      "version": "3110481f04210fd74084eaace15fc443",
+      "result": {
+        "pages": 2,
+        "data": [
+          {
+            "FREE_DATE": "2020-09-04 00:00:00",
+            "BATCH_HOLDER_NUM": 2,
+            "ABLE_FREE_SHARES": 124831.6498,
+            "CURRENT_FREE_SHARES": 124831.6498,
+            "NON_FREE_SHARES": 0,
+            "LIFT_MARKET_CAP": 1257054.713486,
+            "TOTAL_RATIO": 0.042528989385,
+            "FREE_RATIO": 0.042528989385,
+            "NEW": 10.07,
+            "FREE_SHARES_TYPE": "定向增发机构配售股份",
+            "B20_ADJCHRATE": -3.89363723,
+            "A20_ADJCHRATE": -6.91699605,
+            "SECURITY_CODE": "600000"
+          },
+          {
+            "FREE_DATE": "2017-03-20 00:00:00",
+            "BATCH_HOLDER_NUM": 11,
+            "ABLE_FREE_SHARES": 109946.1365,
+            "CURRENT_FREE_SHARES": 109946.1365,
+            "NON_FREE_SHARES": 0,
+            "LIFT_MARKET_CAP": 1774530.64311,
+            "TOTAL_RATIO": 0.050857948411,
+            "FREE_RATIO": 0.050857948411,
+            "NEW": 16.14,
+            "FREE_SHARES_TYPE": "定向增发机构配售股份",
+            "B20_ADJCHRATE": -2.64423077,
+            "A20_ADJCHRATE": -5.55555556,
+            "SECURITY_CODE": "600000"
+          }
+        ],
+        "count": 4
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "fc6f87198da7c9e8214582e0c8b00f6dfde8310c6bd53924bd49df19d5df29ef"
+  },
+  "suspension": {
+    "query": {
+      "date": "20261202"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:14Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_CUSTOM_SUSPEND_DATA_INTERFACE",
+        "columns": "ALL",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "SUSPEND_START_DATE",
+        "sortTypes": "-1",
+        "filter": "(MARKET=\"全部\")(DATETIME='2026-12-02')(SUSPEND_START_DATE<='2026-12-02')"
+      }
+    },
+    "response": {
+      "version": "0267683324937344487254e6b9559e25",
+      "result": {
+        "pages": 5,
+        "data": [
+          {
+            "SECURITY_CODE": "000698",
+            "SECURITY_NAME_ABBR": "ST沈化",
+            "SUSPEND_START_TIME": "2026-12-02 09:30:00",
+            "SUSPEND_END_TIME": "2026-12-02 15:00:00",
+            "SUSPEND_EXPIRE": "停牌一天",
+            "SUSPEND_REASON": "刊登重要公告",
+            "TRADE_MARKET": "深交所主板",
+            "SUSPEND_START_DATE": "2026-12-02 00:00:00",
+            "PREDICT_RESUME_DATE": "2026-12-03 00:00:00",
+            "TRADE_MARKET_CODE": "069001002001",
+            "SECURITY_TYPE_CODE": "058001001",
+            "SECUCODE": "000698.SZ"
+          },
+          {
+            "SECURITY_CODE": "300663",
+            "SECURITY_NAME_ABBR": "科蓝软件",
+            "SUSPEND_START_TIME": "2026-12-01 09:30:00",
+            "SUSPEND_END_TIME": "2026-12-01 15:00:00",
+            "SUSPEND_EXPIRE": "停牌一天",
+            "SUSPEND_REASON": "刊登重要公告",
+            "TRADE_MARKET": "深交所风险警示板",
+            "SUSPEND_START_DATE": "2026-12-01 00:00:00",
+            "PREDICT_RESUME_DATE": "2026-12-02 00:00:00",
+            "TRADE_MARKET_CODE": "069001002005",
+            "SECURITY_TYPE_CODE": "058001001",
+            "SECUCODE": "300663.SZ"
+          }
+        ],
+        "count": 9
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "d45eade0ba8feb6623b3f96ad4c75ece5189f78815dcb8aa2d26f70e110ed7f1"
+  },
+  "block_trade_detail": {
+    "query": {
+      "start_date": null,
+      "end_date": null,
+      "security_type": "ashare",
+      "code": "600000"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:14Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_DATA_BLOCKTRADE",
+        "columns": "SECURITY_CODE,SECURITY_NAME_ABBR,SECUCODE,TRADE_DATE,CHANGE_RATE,CLOSE_PRICE,DEAL_PRICE,PREMIUM_RATIO,DEAL_VOLUME,DEAL_AMT,TURNOVER_RATE,BUYER_CODE,BUYER_NAME,SELLER_CODE,SELLER_NAME,CHANGE_RATE_1DAYS,CHANGE_RATE_5DAYS,CHANGE_RATE_10DAYS,CHANGE_RATE_20DAYS,DAILY_RANK,SECURITY_TYPE_WEB",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "SECURITY_CODE,TRADE_DATE,DAILY_RANK",
+        "sortTypes": "1,-1,1",
+        "filter": "(SECURITY_TYPE_WEB=\"1\")(SECURITY_CODE=\"600000\")"
+      }
+    },
+    "response": {
+      "version": "75ca30a44080e51d0d86124aac0bbe49",
+      "result": {
+        "pages": 129,
+        "data": [
+          {
+            "SECURITY_CODE": "600000",
+            "SECURITY_NAME_ABBR": "浦发银行",
+            "SECUCODE": "600000.SH",
+            "TRADE_DATE": "2026-11-20 00:00:00",
+            "CHANGE_RATE": 1.5888,
+            "CLOSE_PRICE": 10.87,
+            "DEAL_PRICE": 10.87,
+            "PREMIUM_RATIO": 0,
+            "DEAL_VOLUME": 376900,
+            "DEAL_AMT": 4096900,
+            "TURNOVER_RATE": 0.0011316326,
+            "BUYER_CODE": "10510599",
+            "BUYER_NAME": "广发证券股份有限公司慈溪浒山路证券营业部",
+            "SELLER_CODE": "10050414",
+            "SELLER_NAME": "中国国际金融股份有限公司北京建国门外大街证券营业部",
+            "CHANGE_RATE_1DAYS": -1.10395584,
+            "CHANGE_RATE_5DAYS": -2.94388224,
+            "CHANGE_RATE_10DAYS": -4.23183073,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 1,
+            "SECURITY_TYPE_WEB": "1"
+          },
+          {
+            "SECURITY_CODE": "600000",
+            "SECURITY_NAME_ABBR": "浦发银行",
+            "SECUCODE": "600000.SH",
+            "TRADE_DATE": "2026-11-04 00:00:00",
+            "CHANGE_RATE": 0,
+            "CLOSE_PRICE": 10.09,
+            "DEAL_PRICE": 10.09,
+            "PREMIUM_RATIO": 0,
+            "DEAL_VOLUME": 4452900,
+            "DEAL_AMT": 44929800,
+            "TURNOVER_RATE": 0.013369739639,
+            "BUYER_CODE": "0",
+            "BUYER_NAME": "机构专用",
+            "SELLER_CODE": "0",
+            "SELLER_NAME": "机构专用",
+            "CHANGE_RATE_1DAYS": -2.18037661,
+            "CHANGE_RATE_5DAYS": 0.79286422,
+            "CHANGE_RATE_10DAYS": 6.24380575,
+            "CHANGE_RATE_20DAYS": 1.68483647,
+            "DAILY_RANK": 1,
+            "SECURITY_TYPE_WEB": "1"
+          }
+        ],
+        "count": 258
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "3961f87f0c73bd97f5742756a30199b4de1fa5254a688d20f363140ab0cc1bfb"
+  },
+  "block_trade_bshare": {
+    "query": {
+      "start_date": null,
+      "end_date": null,
+      "security_type": "bshare",
+      "code": "900905"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:14Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_DATA_BLOCKTRADE",
+        "columns": "SECURITY_CODE,SECURITY_NAME_ABBR,SECUCODE,TRADE_DATE,CHANGE_RATE,CLOSE_PRICE,DEAL_PRICE,PREMIUM_RATIO,DEAL_VOLUME,DEAL_AMT,TURNOVER_RATE,BUYER_CODE,BUYER_NAME,SELLER_CODE,SELLER_NAME,CHANGE_RATE_1DAYS,CHANGE_RATE_5DAYS,CHANGE_RATE_10DAYS,CHANGE_RATE_20DAYS,DAILY_RANK,SECURITY_TYPE_WEB",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "SECURITY_CODE,TRADE_DATE,DAILY_RANK",
+        "sortTypes": "1,-1,1",
+        "filter": "(SECURITY_TYPE_WEB=\"2\")(SECURITY_CODE=\"900905\")"
+      }
+    },
+    "response": {
+      "version": "60d6a80a2154ae84cdc228a0af1a698b",
+      "result": {
+        "pages": 9,
+        "data": [
+          {
+            "SECURITY_CODE": "900905",
+            "SECURITY_NAME_ABBR": "老凤祥B",
+            "SECUCODE": "900905.SH",
+            "TRADE_DATE": "2026-06-23 00:00:00",
+            "CHANGE_RATE": -0.3862,
+            "CLOSE_PRICE": 3.095,
+            "DEAL_PRICE": 3.05,
+            "PREMIUM_RATIO": -0.014539579968,
+            "DEAL_VOLUME": 2186300,
+            "DEAL_AMT": 6659600,
+            "TURNOVER_RATE": null,
+            "BUYER_CODE": "10087361",
+            "BUYER_NAME": "国泰海通证券股份有限公司国际部",
+            "SELLER_CODE": "10087361",
+            "SELLER_NAME": "国泰海通证券股份有限公司国际部",
+            "CHANGE_RATE_1DAYS": null,
+            "CHANGE_RATE_5DAYS": null,
+            "CHANGE_RATE_10DAYS": null,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 1,
+            "SECURITY_TYPE_WEB": "2"
+          },
+          {
+            "SECURITY_CODE": "900905",
+            "SECURITY_NAME_ABBR": "老凤祥B",
+            "SECUCODE": "900905.SH",
+            "TRADE_DATE": "2026-06-18 00:00:00",
+            "CHANGE_RATE": 1.3399,
+            "CLOSE_PRICE": 3.101,
+            "DEAL_PRICE": 3.05,
+            "PREMIUM_RATIO": -0.016446307643,
+            "DEAL_VOLUME": 2186300,
+            "DEAL_AMT": 6659600,
+            "TURNOVER_RATE": null,
+            "BUYER_CODE": "10087361",
+            "BUYER_NAME": "国泰海通证券股份有限公司国际部",
+            "SELLER_CODE": "10025084",
+            "SELLER_NAME": "国泰海通证券股份有限公司深圳人民南路证券营业部",
+            "CHANGE_RATE_1DAYS": null,
+            "CHANGE_RATE_5DAYS": null,
+            "CHANGE_RATE_10DAYS": null,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 1,
+            "SECURITY_TYPE_WEB": "2"
+          }
+        ],
+        "count": 18
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "d99d774fd998a49660ce914dbc9130e92c264d54e124728bcb88c208a0019e9e"
+  },
+  "block_trade_fund": {
+    "query": {
+      "start_date": null,
+      "end_date": null,
+      "security_type": "fund",
+      "code": "159352"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:15Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_DATA_BLOCKTRADE",
+        "columns": "SECURITY_CODE,SECURITY_NAME_ABBR,SECUCODE,TRADE_DATE,CHANGE_RATE,CLOSE_PRICE,DEAL_PRICE,PREMIUM_RATIO,DEAL_VOLUME,DEAL_AMT,TURNOVER_RATE,BUYER_CODE,BUYER_NAME,SELLER_CODE,SELLER_NAME,CHANGE_RATE_1DAYS,CHANGE_RATE_5DAYS,CHANGE_RATE_10DAYS,CHANGE_RATE_20DAYS,DAILY_RANK,SECURITY_TYPE_WEB",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "SECURITY_CODE,TRADE_DATE,DAILY_RANK",
+        "sortTypes": "1,-1,1",
+        "filter": "(SECURITY_TYPE_WEB=\"3\")(SECURITY_CODE=\"159352\")"
+      }
+    },
+    "response": {
+      "version": "a083aadbd73d5cd40a83890c9e0fa541",
+      "result": {
+        "pages": 29,
+        "data": [
+          {
+            "SECURITY_CODE": "159352",
+            "SECURITY_NAME_ABBR": "南方中证A500ETF",
+            "SECUCODE": "159352.SZ",
+            "TRADE_DATE": "2026-11-17 00:00:00",
+            "CHANGE_RATE": -0.1876,
+            "CLOSE_PRICE": 1.064,
+            "DEAL_PRICE": 1.06,
+            "PREMIUM_RATIO": -0.003759398496,
+            "DEAL_VOLUME": 78947400,
+            "DEAL_AMT": 84000000,
+            "TURNOVER_RATE": null,
+            "BUYER_CODE": "10021768",
+            "BUYER_NAME": "华泰证券股份有限公司南京长江路证券营业部",
+            "SELLER_CODE": "0",
+            "SELLER_NAME": "机构专用",
+            "CHANGE_RATE_1DAYS": null,
+            "CHANGE_RATE_5DAYS": null,
+            "CHANGE_RATE_10DAYS": null,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 14,
+            "SECURITY_TYPE_WEB": "3"
+          },
+          {
+            "SECURITY_CODE": "159352",
+            "SECURITY_NAME_ABBR": "南方中证A500ETF",
+            "SECUCODE": "159352.SZ",
+            "TRADE_DATE": "2026-11-12 00:00:00",
+            "CHANGE_RATE": -1.4427,
+            "CLOSE_PRICE": 1.093,
+            "DEAL_PRICE": 1.11,
+            "PREMIUM_RATIO": 0.015553522415,
+            "DEAL_VOLUME": 40577100,
+            "DEAL_AMT": 45000000,
+            "TURNOVER_RATE": null,
+            "BUYER_CODE": "10021768",
+            "BUYER_NAME": "华泰证券股份有限公司南京长江路证券营业部",
+            "SELLER_CODE": "0",
+            "SELLER_NAME": "机构专用",
+            "CHANGE_RATE_1DAYS": null,
+            "CHANGE_RATE_5DAYS": null,
+            "CHANGE_RATE_10DAYS": null,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 18,
+            "SECURITY_TYPE_WEB": "3"
+          }
+        ],
+        "count": 58
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "86389f115b7145b2bf3598c6ebb6199d37510959cfc519da1165b5a738c83b84"
+  },
+  "block_trade_bond": {
+    "query": {
+      "start_date": null,
+      "end_date": null,
+      "security_type": "bond",
+      "code": "123088"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:15Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_DATA_BLOCKTRADE",
+        "columns": "SECURITY_CODE,SECURITY_NAME_ABBR,SECUCODE,TRADE_DATE,CHANGE_RATE,CLOSE_PRICE,DEAL_PRICE,PREMIUM_RATIO,DEAL_VOLUME,DEAL_AMT,TURNOVER_RATE,BUYER_CODE,BUYER_NAME,SELLER_CODE,SELLER_NAME,CHANGE_RATE_1DAYS,CHANGE_RATE_5DAYS,CHANGE_RATE_10DAYS,CHANGE_RATE_20DAYS,DAILY_RANK,SECURITY_TYPE_WEB",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "SECURITY_CODE,TRADE_DATE,DAILY_RANK",
+        "sortTypes": "1,-1,1",
+        "filter": "(SECURITY_TYPE_WEB=\"4\")(SECURITY_CODE=\"123088\")"
+      }
+    },
+    "response": {
+      "version": "633cc2d5a10b8b25b9c7e396a66144ab",
+      "result": {
+        "pages": 13,
+        "data": [
+          {
+            "SECURITY_CODE": "123088",
+            "SECURITY_NAME_ABBR": "威唐转债",
+            "SECUCODE": "123088.SZ",
+            "TRADE_DATE": "2026-12-03 00:00:00",
+            "CHANGE_RATE": 0.004357184562,
+            "CLOSE_PRICE": 114.758,
+            "DEAL_PRICE": 112.47,
+            "PREMIUM_RATIO": -0.019937607836,
+            "DEAL_VOLUME": 626,
+            "DEAL_AMT": 704062.2,
+            "TURNOVER_RATE": null,
+            "BUYER_CODE": "10028535",
+            "BUYER_NAME": "南京证券股份有限公司南京热河路证券营业部",
+            "SELLER_CODE": "10061517",
+            "SELLER_NAME": "民生证券股份有限公司南京太平南路证券营业部",
+            "CHANGE_RATE_1DAYS": null,
+            "CHANGE_RATE_5DAYS": null,
+            "CHANGE_RATE_10DAYS": null,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 1,
+            "SECURITY_TYPE_WEB": "4"
+          },
+          {
+            "SECURITY_CODE": "123088",
+            "SECURITY_NAME_ABBR": "威唐转债",
+            "SECUCODE": "123088.SZ",
+            "TRADE_DATE": "2026-12-02 00:00:00",
+            "CHANGE_RATE": 0.010458336602,
+            "CLOSE_PRICE": 114.753,
+            "DEAL_PRICE": 112.46,
+            "PREMIUM_RATIO": -0.0199820484,
+            "DEAL_VOLUME": 614,
+            "DEAL_AMT": 690504.4,
+            "TURNOVER_RATE": null,
+            "BUYER_CODE": "10028535",
+            "BUYER_NAME": "南京证券股份有限公司南京热河路证券营业部",
+            "SELLER_CODE": "10030460",
+            "SELLER_NAME": "中国银河证券股份有限公司南京王府大街证券营业部",
+            "CHANGE_RATE_1DAYS": null,
+            "CHANGE_RATE_5DAYS": null,
+            "CHANGE_RATE_10DAYS": null,
+            "CHANGE_RATE_20DAYS": null,
+            "DAILY_RANK": 11,
+            "SECURITY_TYPE_WEB": "4"
+          }
+        ],
+        "count": 26
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "fe557b3bcde5b81bb16622cd9f08afa12236443e06e7fb22b7e21e746633bc72"
+  },
+  "restricted_stockholders": {
+    "query": {
+      "dataset": "stockholders",
+      "market": "全部股票",
+      "start_date": null,
+      "end_date": null,
+      "code": "600000",
+      "free_date": "20200904"
+    },
+    "resolved_date": null,
+    "captured_at": "2026-12-07T01:50:15Z",
+    "request": {
+      "url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
+      "params": {
+        "reportName": "RPT_LIFT_GD",
+        "columns": "LIMITED_HOLDER_NAME,ADD_LISTING_SHARES,ACTUAL_LISTED_SHARES,ADD_LISTING_CAP,LOCK_MONTH,RESIDUAL_LIMITED_SHARES,FREE_SHARES_TYPE,PLAN_FEATURE,SECURITY_CODE,FREE_DATE,HOLDER_CODE",
+        "pageNumber": "1",
+        "pageSize": "2",
+        "source": "WEB",
+        "client": "WEB",
+        "sortColumns": "ADD_LISTING_SHARES",
+        "sortTypes": "-1",
+        "filter": "(SECURITY_CODE=\"600000\")(FREE_DATE='2020-09-04')"
+      }
+    },
+    "response": {
+      "version": "2731d043091b49e0bd9e4e545a83baf5",
+      "result": {
+        "pages": 1,
+        "data": [
+          {
+            "LIMITED_HOLDER_NAME": "上海国际集团有限公司",
+            "ADD_LISTING_SHARES": 842003367,
+            "ACTUAL_LISTED_SHARES": 842003367,
+            "ADD_LISTING_CAP": 8478973905.69,
+            "LOCK_MONTH": 36,
+            "RESIDUAL_LIMITED_SHARES": 0,
+            "FREE_SHARES_TYPE": "定向增发机构配售股份",
+            "PLAN_FEATURE": "实施",
+            "SECURITY_CODE": "600000",
+            "FREE_DATE": "2020-09-04 00:00:00",
+            "HOLDER_CODE": "10010407"
+          },
+          {
+            "LIMITED_HOLDER_NAME": "上海国鑫投资发展有限公司",
+            "ADD_LISTING_SHARES": 406313131,
+            "ACTUAL_LISTED_SHARES": 406313131,
+            "ADD_LISTING_CAP": 4091573229.17,
+            "LOCK_MONTH": 36,
+            "RESIDUAL_LIMITED_SHARES": 0,
+            "FREE_SHARES_TYPE": "定向增发机构配售股份",
+            "PLAN_FEATURE": "实施",
+            "SECURITY_CODE": "600000",
+            "FREE_DATE": "2020-09-04 00:00:00",
+            "HOLDER_CODE": "10015359"
+          }
+        ],
+        "count": 2
+      },
+      "success": true,
+      "message": "ok",
+      "code": 0
+    },
+    "response_sha256": "254b3c1db052ff94c36620dfed73a8f03c2ebea36d044b9aa0701fc94a6c9d48"
+  }
+}
